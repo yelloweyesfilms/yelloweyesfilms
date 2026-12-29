@@ -1,4 +1,36 @@
 {
   "cleanUrls": true,
-  "trailingSlash": true
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/nos-films/",
+      "destination": "/films/",
+      "permanent": false
+    },
+    {
+      "source": "/hikikomori/",
+      "destination": "/films/",
+      "permanent": false
+    },
+    {
+      "source": "/les-news/",
+      "destination": "/news/",
+      "permanent": false
+    },
+    {
+      "source": "/fondatrice/",
+      "destination": "https://www.sophieattelann.com/a-propos",
+      "permanent": false
+    },
+    {
+      "source": "/la-parite/",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/video-club/",
+      "destination": "/",
+      "permanent": false
+    }
+  ]
 }
