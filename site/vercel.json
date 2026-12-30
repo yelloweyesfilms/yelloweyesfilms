@@ -24,7 +24,7 @@
     },
     {
       "source": "/la-parite/",
-      "destination": "/",
+      "destination": "/parite/",
       "permanent": false
     },
     {
