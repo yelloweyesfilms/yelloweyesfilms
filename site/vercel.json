@@ -21,11 +21,6 @@
       "source": "/la-parite/",
       "destination": "/parite/",
       "permanent": false
-    },
-    {
-      "source": "/video-club/",
-      "destination": "/",
-      "permanent": false
     }
   ]
 }
